@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NEON BIRD Privacy Policy</title>
+  <style>
+    :root {
+      --bg1: #090f2d;
+      --bg2: #1a1140;
+      --card: #0f1a3d;
+      --line: #2de2ff;
+      --accent: #ff4ecd;
+      --text: #eaf7ff;
+      --muted: #a3c6dd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "SF Pro Text", "Noto Sans", sans-serif;
+      color: var(--text);
+      background: radial-gradient(1000px 500px at 80% 0%, #2d1c7a 0%, transparent 60%),
+                  linear-gradient(160deg, var(--bg1), var(--bg2));
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    .wrap {
+      width: min(980px, 92vw);
+      margin: 40px auto;
+    }
+    .hero {
+      border: 1px solid #1f3d6a;
+      background: linear-gradient(180deg, rgba(45, 226, 255, 0.08), rgba(255, 78, 205, 0.06));
+      border-radius: 18px;
+      padding: 26px;
+      box-shadow: 0 0 0 1px rgba(255,255,255,0.03) inset, 0 14px 40px rgba(0,0,0,0.35);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 5vw, 44px);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-shadow: 0 0 18px rgba(45,226,255,0.45), 0 0 22px rgba(255,78,205,0.28);
+    }
+    .sub { color: var(--muted); margin: 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .card {
+      border: 1px solid #1f3d6a;
+      background: rgba(13, 24, 56, 0.8);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .card h2 {
+      font-size: 18px;
+      margin: 0 0 8px;
+      color: #b6f4ff;
+    }
+    .card p, .card li { color: var(--text); margin: 0; }
+    .card ul { margin: 0; padding-left: 18px; }
+    .divider {
+      height: 2px;
+      margin: 24px 0;
+      background: linear-gradient(90deg, transparent, var(--line), var(--accent), transparent);
+      opacity: 0.8;
+    }
+    .note {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 16px;
+    }
+    a { color: #84f1ff; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Privacy Policy</h1>
+      <p class="sub"><strong>App:</strong> NEON BIRD | <strong>Package:</strong> com.oneshot.neondrift</p>
+      <p class="sub"><strong>Last updated:</strong> February 27, 2026</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="grid">
+      <article class="card">
+        <h2>1. Overview</h2>
+        <p>NEON BIRD is an offline arcade game. We do not require account registration and do not intentionally collect personal information such as name, email, phone number, contacts, photos, or precise location.</p>
+      </article>
+
+      <article class="card">
+        <h2>2. Data Stored Locally</h2>
+        <ul>
+          <li>Game settings (language, sound settings)</li>
+          <li>Local gameplay records (best score and game progress values)</li>
+        </ul>
+        <p>These values are stored on your device and are used only for game functionality.</p>
+      </article>
+
+      <article class="card">
+        <h2>3. Network and SDKs</h2>
+        <p>The app uses in-app rating flows through store SDKs:</p>
+        <ul>
+          <li>Google Play In-App Review</li>
+          <li>RuStore Review SDK</li>
+        </ul>
+        <p>Store SDKs may process technical service data as required for their platform features.</p>
+      </article>
+
+      <article class="card">
+        <h2>4. Permissions</h2>
+        <ul>
+          <li><code>android.permission.INTERNET</code> — needed for store SDK service communication</li>
+          <li><code>android.permission.RECEIVE_BOOT_COMPLETED</code> — used by RuStore SDK background service components</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>5. Data Sharing</h2>
+        <p>We do not sell user data. We do not share personal data with third parties. Technical processing by app stores follows their own privacy terms.</p>
+      </article>
+
+      <article class="card">
+        <h2>6. Children’s Privacy</h2>
+        <p>NEON BIRD does not knowingly collect personal data from children.</p>
+      </article>
+
+      <article class="card">
+        <h2>7. Security</h2>
+        <p>We apply reasonable technical measures to keep app data and app signing materials secure.</p>
+      </article>
+
+      <article class="card">
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy. Any changes will be posted on this page with a new “Last updated” date.</p>
+      </article>
+
+      <article class="card">
+        <h2>9. Contact</h2>
+        <p>For privacy questions, contact the developer using the support channel in the store listing of NEON BIRD.</p>
+      </article>
+    </section>
+
+    <p class="note">This policy page is provided for publication in Google Play and RuStore listings.</p>
+  </main>
+</body>
+</html>
